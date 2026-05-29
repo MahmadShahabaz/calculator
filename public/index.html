@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="calculator-card">
+        <header class="app-header">
+          <div>
+            <p class="eyebrow">Express Calculator</p>
+            <h1>Modern Calculator</h1>
+          </div>
+          <span class="status-pill">Live</span>
+        </header>
+
+        <div class="display-panel" aria-live="polite" aria-label="Calculator display">
+          <p class="display-label">Expression</p>
+          <div id="display" class="display-text">0</div>
+        </div>
+
+        <div class="button-grid" role="group" aria-label="Calculator buttons">
+          <button class="btn btn-ac" data-value="AC">AC</button>
+          <button class="btn btn-del" data-value="⌫">⌫</button>
+          <button class="btn btn-op" data-value="÷">÷</button>
+          <button class="btn btn-op" data-value="×">×</button>
+
+          <button class="btn" data-value="7">7</button>
+          <button class="btn" data-value="8">8</button>
+          <button class="btn" data-value="9">9</button>
+          <button class="btn btn-op" data-value="-">−</button>
+
+          <button class="btn" data-value="4">4</button>
+          <button class="btn" data-value="5">5</button>
+          <button class="btn" data-value="6">6</button>
+          <button class="btn btn-op" data-value="+">+</button>
+
+          <button class="btn" data-value="1">1</button>
+          <button class="btn" data-value="2">2</button>
+          <button class="btn" data-value="3">3</button>
+          <button class="btn btn-equals" data-value="=">=</button>
+
+          <button class="btn btn-zero" data-value="0">0</button>
+          <button class="btn" data-value=".">.</button>
+        </div>
+
+        <p class="hint">Tip: Use your keyboard or tap the buttons. Press Enter for equals and Esc for clear.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
